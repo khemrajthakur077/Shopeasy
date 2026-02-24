@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Testing</title>
+    <link rel="icon" type="image/png" href="image/woman.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="brand">ShopEasy</div>
+
+      <div class="nav-buttons">
+        <button class="login">Login</button>
+        <button class="signup">Sign Up</button>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Daily Shopping Made Easy</h1>
+        <p>Buy groceries, essentials, and more at the best prices.</p>
+        <button>Shop Now</button>
+      </div>
+
+      <img
+        src="https://media.istockphoto.com/id/1414489347/photo/happy-little-girl-pointing-at-backpack-while-buying-school-supplies-with-her-parents-in.jpg?s=1024x1024&w=is&k=20&c=mtL2UZ7C1BjQdyCmattgDEFJgVvekqc9Kq_Tgfl6xjM="
+        alt="shopping"
+      />
+    </section>
+
+    <h1>Daily Shopping</h1>
+    <div id="loading">Loading products...</div>
+    <div id="container"></div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Brand -->
+        <div class="footer-section">
+          <h2>ShopEasy</h2>
+          <p>Your daily shopping partner. Best products at best prices.</p>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li>
+              <a href="#"><i class="fas fa-home"></i> Home</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-shopping-cart"></i> Shop</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-info-circle"></i> About</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-phone"></i> Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p><i class="fas fa-envelope"></i> support@shopeasy.com</p>
+          <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <p>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ShopEasy. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="api.js"></script>
+  </body>
+</html>
